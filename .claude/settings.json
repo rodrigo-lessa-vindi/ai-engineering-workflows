@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "github@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true
+  },
+  "model": "opusplan",
+  "effortLevel": "medium",
+  "theme": "dark-ansi",
+  "switchModelsOnFlag": false
+}
+
+// O alias opusplan usa o Opus no Plan Mode e o Sonnet na execução. 
+// Na variável de configuração, o modelo do Opus vale para o opusplan quando o Plan Mode está ativo, e o do Sonnet quando não está. 
+// A outra opção é /model sonnet, se você quiser economizar mais e chamar o Opus só via subagente.
+
+// Preços em US$ por milhão de tokens em 2026:
+// #	Modelo	ID	Input	Output
+// 1	Haiku 5.5	claude-haiku-5-5	$0,10	$0,50
+// 3	Sonnet 5.5	claude-sonnet-5-5	$2,00	$10,00
+// 6	Opus 5.5	claude-opus-5-5	$4,00	$20,00
